@@ -1,0 +1,6 @@
+{
+  "name": "ChromaType Studio",
+  "description": "Interactive macOS-inspired color palette, modular typography scale, WCAG contrast matrix, and SVG/CSS token studio for web designers and frontend engineers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
